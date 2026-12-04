@@ -80,26 +80,6 @@ I'm a student developer who enjoys learning through building. I like the creativ
 
 ---
 
-## 🏷️ Live GitHub Badges
-
-These are live Shields.io profile and repository metrics. They update from GitHub's public data; they are not manually claimed achievements.
-
-<div align="center">
-
-[![Followers](https://img.shields.io/github/followers/SaOYaD-SZN?style=for-the-badge&label=FOLLOWERS&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN)
-[![Public Repositories](https://img.shields.io/github/repos/SaOYaD-SZN?style=for-the-badge&label=PUBLIC%20REPOS&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN?tab=repositories)
-[![Public Gists](https://img.shields.io/github/gists/SaOYaD-SZN?style=for-the-badge&label=PUBLIC%20GISTS&color=9B7BD5&labelColor=242033)](https://gist.github.com/SaOYaD-SZN)
-
-[![Hyprland Dots Stars](https://img.shields.io/github/stars/SaOYaD-SZN/Hyprland-Dots?style=for-the-badge&label=HYPRLAND%20DOTS&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN/Hyprland-Dots)
-[![Wallpaper Stars](https://img.shields.io/github/stars/SaOYaD-SZN/Aesthetic-Wallpapers?style=for-the-badge&label=WALLPAPER%20STARS&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN/Aesthetic-Wallpapers)
-[![Portfolio Stars](https://img.shields.io/github/stars/SaOYaD-SZN/SaOYaD-SZN.github.io?style=for-the-badge&label=PORTFOLIO%20STARS&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN/SaOYaD-SZN.github.io)
-[![Neovim Dots Stars](https://img.shields.io/github/stars/SaOYaD-SZN/Neovim-Dots?style=for-the-badge&label=NEOVIM%20DOTS&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN/Neovim-Dots)
-[![Hoshiko Bot Stars](https://img.shields.io/github/stars/SaOYaD-SZN/Hoshiko-bot?style=for-the-badge&label=HOSHIKO%20BOT&color=9B7BD5&labelColor=242033)](https://github.com/SaOYaD-SZN/Hoshiko-bot)
-
-</div>
-
----
-
 ## 🌐 Connect
 
 <div align="center">
